@@ -1,27 +1,126 @@
-# Build and CMake files
+# =====================
+# Build & CMake
+# =====================
 build/
 CMakeFiles/
 CMakeCache.txt
-Makefile
+CMakeUserPresets.json
 cmake_install.cmake
+compile_commands.json
+Makefile
 
-# Compiled files
+# =====================
+# Compiled / Object files
+# =====================
 *.o
 *.obj
 *.exe
 *.out
 *.a
 *.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.elf
+*.bin
 
-# Logs and temp
+# =====================
+# Coverage
+# =====================
+*.gcov
+*.gcda
+*.gcno
+coverage_report/
+
+# =====================
+# Core dumps
+# =====================
+core
+core.*
+
+# =====================
+# Logs & Temp
+# =====================
 *.log
+*.tmp
+*.swp
+*.swo
+*~
 
-# System or IDE files
-.DS_Store
-Thumbs.db
+# =====================
+# IDE / System
+# =====================
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
 
-# Backup files
-*~
-.vscode/
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+
+# =====================
+# In-place compiled executables
+# (no extension, built next to source)
+# =====================
+CMake/HelloWorld/hello
+Deterministic_CoreAssignment/CoreAssign/AssignCore
+Deterministic_CoreAssignment/CoreAssign/checkcore
+Deterministic_CoreAssignment/CoreAssign/main2
+Deterministic_CoreAssignment/MemoryPool/main
+Deterministic_CoreAssignment/MemoryPool/step1
+Deterministic_CoreAssignment/MemoryPool/step2
+Deterministic_CoreAssignment/MemoryPool/step3
+Deterministic_CoreAssignment/MemoryPool/step4
+Deterministic_CoreAssignment/ThreadPriority/basic
+Deterministic_CoreAssignment/ThreadPriority/main
+Deterministic_CoreAssignment/Tools/moniter
+Deterministic_CoreAssignment/Tools/simple_demo
+File_handling/file1
+Future/AsyncDemo
+Future/Promise/main
+Future/async/basic
+IPC/Shared_Memory/main
+IPC/Shared_Memory/main1
+IPC/Shared_Memory/reader
+IPC/Shared_Memory/writer
+IPC/Sockets/TCP/client
+IPC/Sockets/TCP/server
+Memory/SmartPointers/Raw/main
+Memory/SmartPointers/Raw/main1
+Memory/simple/main
+SignalHandle/main
+SignalHandle/main2
+Task_Scheduling/FuntionPointer/Fp
+Task_Scheduling/Lamda/main
+Threads/DeadLock/sol1
+Threads/DeadLock/sol2
+Threads/DeadLock/sol3
+Threads/DeadLock/sol4
+Threads/Fork/main
+Threads/Fork/main1
+Threads/Fork/main2
+Threads/Semaphore/binary
+Threads/Semaphore/count
+Threads/ThreadPool/pool
+Threads/concurrency/cv
+Threads/concurrency/fork
+Threads/concurrency/thread1
+Threads/concurrency/thread2
+Threads/concurrency/thread3
+Threads/concurrency/thread4
+Threads/concurrency/thread6
+Threads/concurrency/thread7
+Threads/concurrency/try_lock
+Threads/sample/t1
+Threads/sample/t2
+gdb/core
+gdb/main
+oops/construct_destruct/a1
+oops/construct_destruct/a2
+oops/construct_destruct/a3
+oops/shallow_deep_copy/d
+oops/shallow_deep_copy/s

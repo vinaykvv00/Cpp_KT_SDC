@@ -1,27 +1,126 @@
-# Build and CMake files
+# =====================
+# Build & CMake
+# =====================
 build/
 CMakeFiles/
 CMakeCache.txt
-Makefile
+CMakeUserPresets.json
 cmake_install.cmake
+compile_commands.json
+Makefile
 
-# Compiled files
+# =====================
+# Compiled / Object files
+# =====================
 *.o
 *.obj
 *.exe
 *.out
 *.a
 *.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.elf
+*.bin
 
-# Logs and temp
+# =====================
+# Coverage
+# =====================
+*.gcov
+*.gcda
+*.gcno
+coverage_report/
+
+# =====================
+# Core dumps
+# =====================
+core
+core.*
+
+# =====================
+# Logs & Temp
+# =====================
 *.log
+*.tmp
+*.swp
+*.swo
+*~
 
-# System or IDE files
-.DS_Store
-Thumbs.db
+# =====================
+# IDE / System
+# =====================
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
 
-# Backup files
-*~
-.vscode/
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+
+# =====================
+# In-place compiled executables
+# (no extension, built next to source)
+# =====================
+Concepts/CMake/HelloWorld/hello
+Concepts/Deterministic_CoreAssignment/CoreAssign/AssignCore
+Concepts/Deterministic_CoreAssignment/CoreAssign/checkcore
+Concepts/Deterministic_CoreAssignment/CoreAssign/main2
+Concepts/Deterministic_CoreAssignment/MemoryPool/main
+Concepts/Deterministic_CoreAssignment/MemoryPool/step1
+Concepts/Deterministic_CoreAssignment/MemoryPool/step2
+Concepts/Deterministic_CoreAssignment/MemoryPool/step3
+Concepts/Deterministic_CoreAssignment/MemoryPool/step4
+Concepts/Deterministic_CoreAssignment/ThreadPriority/basic
+Concepts/Deterministic_CoreAssignment/ThreadPriority/main
+Concepts/Deterministic_CoreAssignment/Tools/moniter
+Concepts/Deterministic_CoreAssignment/Tools/simple_demo
+Concepts/File_handling/file1
+Concepts/Future/AsyncDemo
+Concepts/Future/Promise/main
+Concepts/Future/async/basic
+Concepts/IPC/Shared_Memory/main
+Concepts/IPC/Shared_Memory/main1
+Concepts/IPC/Shared_Memory/reader
+Concepts/IPC/Shared_Memory/writer
+Concepts/IPC/Sockets/TCP/client
+Concepts/IPC/Sockets/TCP/server
+Concepts/Memory/SmartPointers/Raw/main
+Concepts/Memory/SmartPointers/Raw/main1
+Concepts/Memory/simple/main
+Concepts/SignalHandle/main
+Concepts/SignalHandle/main2
+Concepts/Task_Scheduling/FuntionPointer/Fp
+Concepts/Task_Scheduling/Lamda/main
+Concepts/Threads/DeadLock/sol1
+Concepts/Threads/DeadLock/sol2
+Concepts/Threads/DeadLock/sol3
+Concepts/Threads/DeadLock/sol4
+Concepts/Threads/Fork/main
+Concepts/Threads/Fork/main1
+Concepts/Threads/Fork/main2
+Concepts/Threads/Semaphore/binary
+Concepts/Threads/Semaphore/count
+Concepts/Threads/ThreadPool/pool
+Concepts/Threads/concurrency/cv
+Concepts/Threads/concurrency/fork
+Concepts/Threads/concurrency/thread1
+Concepts/Threads/concurrency/thread2
+Concepts/Threads/concurrency/thread3
+Concepts/Threads/concurrency/thread4
+Concepts/Threads/concurrency/thread6
+Concepts/Threads/concurrency/thread7
+Concepts/Threads/concurrency/try_lock
+Concepts/Threads/sample/t1
+Concepts/Threads/sample/t2
+Concepts/gdb/core
+Concepts/gdb/main
+Concepts/oops/construct_destruct/a1
+Concepts/oops/construct_destruct/a2
+Concepts/oops/construct_destruct/a3
+Concepts/oops/shallow_deep_copy/d
+Concepts/oops/shallow_deep_copy/s
