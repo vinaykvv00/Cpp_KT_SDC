@@ -1,0 +1,113 @@
+# ============================================================
+# Cpp_INT_EXP/.gitignore
+# Covers: compiled executables, intermediate build files,
+#         CMake build dirs, coverage output, core dumps
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. In-place compiled executables (no extension, next to source)
+#    e.g. 01_Padding_Packing/main, 03_Delete_HowM/main,
+#         03_Delete_HowM/cookie_experiment, 02_Compilation/hello
+# ------------------------------------------------------------
+main
+main2
+hello
+hello_static
+hello_dynamic
+cookie_experiment
+
+# ------------------------------------------------------------
+# 2. Intermediate compilation files (-save-temps / -E / -S / -c)
+#    main.i (preprocessed), main.s (assembly), main.o (object)
+# ------------------------------------------------------------
+*.i
+*.ii
+*.s
+*.o
+*.obj
+*.lo
+*.gch
+*.pch
+*.d
+
+# ------------------------------------------------------------
+# 3. CMake build directories (any depth)
+# ------------------------------------------------------------
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+cmake_uninstall.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+DartConfiguration.tcl
+CPackConfig.cmake
+CPackSourceConfig.cmake
+_deps/
+
+# ------------------------------------------------------------
+# 4. Make / Autotools artifacts
+# ------------------------------------------------------------
+Makefile.in
+configure
+config.status
+config.h
+autom4te.cache/
+*.la
+*.lo
+.libs/
+
+# ------------------------------------------------------------
+# 5. Libraries (built artifacts)
+# ------------------------------------------------------------
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.exp
+
+# ------------------------------------------------------------
+# 6. Coverage output (gTest / gcov)
+# ------------------------------------------------------------
+*.gcda
+*.gcno
+*.gcov
+*.info
+coverage.info
+coverage_report/
+coverage/
+lcov-report/
+
+# ------------------------------------------------------------
+# 7. Core dumps & crash artifacts (gdb folder)
+# ------------------------------------------------------------
+core
+core.*
+*.core
+
+# ------------------------------------------------------------
+# 8. Debug / profiling artifacts
+# ------------------------------------------------------------
+*.dSYM/
+*.stackdump
+*.profraw
+*.profdata
+callgrind.out.*
+gmon.out
+
+# ------------------------------------------------------------
+# 9. Editor / OS junk
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
